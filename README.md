@@ -246,22 +246,24 @@ I also work on practical projects related to AI, Machine Learning, Python and da
 </tr>
 </table>
 ---
+
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=RajVerma-ai&show_icons=true&theme=tokyonight&hide_border=true&card_width=400"
+    src="https://github-readme-stats.vercel.app/api?username=RajVerma-ai&show_icons=true&theme=tokyonight&hide_border=true&card_width=400&cache_seconds=1800"
     width="400"
     height="200"
     alt="GitHub Statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajVerma-ai&layout=compact&theme=tokyonight&hide_border=true&langs_count=5&card_width=400"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajVerma-ai&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&card_width=400&size_weight=0.5&count_weight=0.5&cache_seconds=1800"
     width="400"
     height="200"
     alt="Most Used Languages"
   />
 </p>
+
 
 ## 🔥 GitHub Streak
 
